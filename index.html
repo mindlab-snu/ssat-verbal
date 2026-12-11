@@ -2632,7 +2632,15 @@ const DATA = [
 {cat:"unknown", date:"2026-12-11", lv:"IGP2 Synonyms", pg:"p.112 #18", w:"PARRY", pos:"verb", o:["deflect", "abridge", "collect", "exhale", "prohibit"], a:0, pick:4, ko:"to block or turn aside a blow or question",
  tip:"He took prohibit — a guess at ‘stop something’. PARRY was one of the words he marked as unknown in HIT Vocabulary (Oct 3). A fencer parries a thrust by knocking it aside: <strong>deflect</strong>.", pat:6},
 {cat:"type", date:"2026-12-11", t:"an", lv:"IGP2 Analogies", pg:"p.115 #37", w:"Sweet is to savory as", pos:"one kind of taste : a contrasting kind", o:["taste is to sour", "color is to red", "sugar is to salt", "flavor is to odor", "dessert is to enjoy"], a:2, pick:3, ko:"Sweet and savory are two contrasting kinds of taste; sugar and salt are the two seasonings behind them.",
- tip:"He took flavor is to odor, two different senses rather than two contrasting kinds within one sense. Sweet and savory sit on the same scale (taste), just as sugar and salt are the matching pair of seasonings. (No answer mark on the page: answer judged from the logic.)", pat:5}
+ tip:"He took flavor is to odor, two different senses rather than two contrasting kinds within one sense. Sweet and savory sit on the same scale (taste), just as sugar and salt are the matching pair of seasonings. (No answer mark on the page: answer judged from the logic.)", pat:5},
+{cat:"look", date:"2026-12-11", lv:"MK3 Synonyms", pg:"#23", w:"CONTRITE", pos:"adjective", o:["vengeful", "relaxed", "content", "remorseful", "contrary"], a:3, pick:2, ko:"feeling sorry for what you did",
+ tip:"Third miss (Sep 20: vengeful, Sep 23: relaxed). This time he took content — the look-alike (con-t…). A contrite person is full of regret: <strong>remorseful</strong>. Picture a contrite apology.", pat:1},
+{cat:"opposite", date:"2026-12-11", lv:"MK3 Synonyms", pg:"#30", w:"BEREFT", pos:"adjective", o:["psychic", "laden", "wealthy", "refreshed", "deprived"], a:4, pick:1, ko:"having lost something, such as a loved one or a quality",
+ tip:"Second miss (Nov 11: psychic; laden was a choice that day too). He took laden — heavily loaded, the opposite. Bereft means left without something: <strong>deprived</strong> (bereft of hope).", pat:7},
+{cat:"func", date:"2026-12-11", t:"an", lv:"MK3 Analogies", pg:"#31", w:"Census is to population as", pos:"the count : what it counts", o:["vote is to election", "map is to territory", "poll is to candidate", "receipt is to store", "inventory is to merchandise"], a:4, pick:2, ko:"A census is an official count of a population; an inventory is a count of merchandise in stock.",
+ tip:"Third miss of this stem, and the same trap as Sep 23 (poll is to voters): a poll feels like a census because both survey people. But a poll asks opinions; a census <i>counts</i>. His own note was right — a survey to find the population — so match ‘count of’: inventory is to merchandise.", pat:5},
+{cat:"func", date:"2026-12-11", t:"an", lv:"MK3 Analogies", pg:"#50", w:"Sieve is to strain as", pos:"tool : the action it does", o:["kitchen is to cook", "broom is to sweep", "flour is to bake", "mop is to floor", "knife is to fork"], a:1, pick:0, ko:"A sieve is a tool used to strain; a broom is a tool used to sweep.",
+ tip:"He took kitchen is to cook, but a kitchen is a place, not a tool. Tool : action is <strong>broom : sweep</strong>; mop : floor is tool : the surface it is used on.", pat:5}
 ];
 /* Each passage: lines are the book's own lines, so the line numbers in the
    questions point at the right place. A blank string starts a new paragraph. */
@@ -8987,7 +8995,9 @@ const LEVELS = [
   {key:"IGP1 Synonyms", ko:"Ivy Global Practice Test 1"},
   {key:"IGP1 Analogies", ko:"Ivy Global Practice Test 1"},
   {key:"IGP2 Synonyms", ko:"Ivy Global Practice Test 2"},
-  {key:"IGP2 Analogies", ko:"Ivy Global Practice Test 2"}
+  {key:"IGP2 Analogies", ko:"Ivy Global Practice Test 2"},
+  {key:"MK3 Synonyms", ko:"Verbal Mock Test 3"},
+  {key:"MK3 Analogies", ko:"Verbal Mock Test 3"}
 ];
 const isAna = d => d.t === "an";
 const SYN = DATA.filter(d=>!isAna(d));
@@ -9854,7 +9864,8 @@ const SRC_LABEL = {
   MK2:"Verbal Mock Test 2 \u00b7 harder choices \u00b7 31/60",
   MK4:"Verbal Mock Test 4 \u00b7 40/60",
   IGP1:"Ivy Global Practice Test 1 \u00b7 Sec 3 pp.62\u201368",
-  IGP2:"Ivy Global Practice Test 2 \u00b7 Sec 3 \u00b7 54/60"
+  IGP2:"Ivy Global Practice Test 2 \u00b7 Sec 3 \u00b7 54/60",
+  MK3:"Verbal Mock Test 3 \u00b7 #13\u201356 shown"
 };
 const SESSION_LABEL = {
   "2026-09-05":"Ivy Global Synonym Workbook pp.40\u201361 (Basic \u2192 Upper Level Challenge)",
@@ -11241,7 +11252,12 @@ const SESSION_NOTES = {
        "Reading 12 misses: PT1 5 (pages with Q11–14, 26–29, 35–38), PT2 7 (33/40, all found). Infer 7 · detail 2 · tone 2 · whole 1.",
        "<b>Look-alikes are back on top:</b> deduce→deduct, regimen→regiment, trounce→pounce, persecute→prosecute, mirth→myrrh, partridge→ridge, irascible→irrational. RENDITION: same pick as Sep 8 (collection). DEDUCE: second miss.",
        "<b>Reading:</b> several picks were true of the <i>other</i> side of a contrast (internal shells belong to cuttlefish; small scales to the Thaayorre) or swapped who did what (Silbo Gomero). Tone: gloom words (morose, hopelessness) chosen where the passage is reflective or suspenseful."],
-   todo:"Before choosing an infer/detail answer, ask: whose fact is this — the group the question asks about, or the one it is contrasted with? Upload PT1 pp.65 and 69 (#27–30, 57–60) if done."}
+   todo:"Before choosing an infer/detail answer, ask: whose fact is this — the group the question asks about, or the one it is contrasted with? Upload PT1 pp.65 and 69 (#27–30, 57–60) if done."},
+  {h:"Verbal Mock Test 3 · #13–56 shown",
+   li:["4 misses in 44 questions: synonyms 2 (CONTRITE, BEREFT), analogies 2 (Census:population, Sieve:strain).",
+       "<b>All three repeats are old words:</b> CONTRITE is a third miss with a new pick each time (vengeful, relaxed, now content); BEREFT a second (Nov 11); Census:population a third, and again the ‘poll’ trap from Sep 23.",
+       "His relationship notes were correct on 25 of 26 analogies, including Census (‘a survey to find the population’). The miss came from matching topic (poll ≈ survey) instead of the relation he had written."],
+   todo:"Card set: contrite, bereft. For analogies, underline the verb in the written relation (counts, used to strain) and check that verb fits the chosen pair. Upload #1–12 and #57–60 if done."}
 ]
 };
 
